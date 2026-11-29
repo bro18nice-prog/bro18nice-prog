@@ -17,6 +17,14 @@ Jarvis and Titan are separate projects with their own code and setup.
 
 These are personal projects under active development. Each repository documents setup, current limitations, and checks you can run.
 
+## Client work
+
+- **[Medicenter Clinic](https://medicenterclinic.ro)** — website and online booking agenda for a medical clinic in Suceava. Static site on Cloudflare Workers, appointments and staff accounts on Supabase with row-level security.
+
+## In progress
+
+- **JARVIS Sky** — a Raspberry Pi station that tracks planes, satellites, and local weather, with a voice and display interface. Private while in development.
+
 ## Smaller projects
 
 - **[Valentine](https://github.com/bro18nice-prog/valentine)** — a small interactive page built with HTML, CSS, and JavaScript.
