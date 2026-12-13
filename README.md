@@ -12,6 +12,7 @@ I build apps and small hardware projects, and learn by making them work end to e
 | **[Conquer](https://github.com/bro18nice-prog/Conquer)** | Turns walks and runs into a territory game, with optional private groups | React Native · TypeScript · Expo · Supabase |
 | **[Titan](https://github.com/bro18nice-prog/Titan)** | A local voice assistant for Windows, with smart-home integrations and companion tools | Python · Whisper · Vosk · FastAPI |
 | **[Jarvis](https://github.com/bro18nice-prog/Jarvis)** | A separate Windows voice assistant with Gemini conversations, desktop controls, and a web control panel | Python · Gemini · faster-whisper · Edge TTS |
+| **[Qup](https://github.com/bro18nice-prog/qup-hackstage)** | Crowd analytics for festivals, built with a teammate at the HACKSTAGE 2026 hackathon: cameras estimate crowd density without recognizing faces, and a map simulates measures before organizers act. [Live demo](https://qup-hackstage-web.vercel.app) | Python · OpenCV · JavaScript · Supabase |
 
 Jarvis and Titan are separate projects with their own code and setup.
 
